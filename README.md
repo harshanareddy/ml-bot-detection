@@ -1,2 +1,25 @@
-# ml-bot-detection
-Machine learning-based system to detect social media bots using NLP and classification models. Implements TF-IDF feature extraction, combines textual and numerical data, and evaluates Decision Tree, Random Forest, and SVM models, achieving ~77% accuracy. Includes end-to-end pipeline from preprocessing to prediction with a Streamlit-based interface.
+# Machine Learning-Based Bot Detection
+
+This project focuses on detecting social media bots using machine learning techniques.
+
+## Features
+- Text feature extraction using TF-IDF
+- Combined textual and numerical feature engineering
+- Models: Decision Tree, Random Forest, SVM
+- Achieved ~77% accuracy using Random Forest
+- End-to-end pipeline from preprocessing to prediction
+- Streamlit-based web application for real-time detection
+
+## Tech Stack
+Python, Scikit-learn, Pandas, NumPy, NLP, Streamlit
+
+## How to Run
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run notebook or app
+
+## Future Improvements
+- Deep learning models
+- Real-time API integration
+- Larger dataset training
